@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heritage Haveli — Punjabi Heritage Hotel &amp; Restaurant, Rupnagar</title>
+<meta name="description" content="Heritage Haveli on National Highway 21, Roopnagar, Punjab — a 3-star heritage hotel &amp; restaurant offering authentic Punjabi hospitality, traditional cuisine, and modern comfort on NH21. Call +91 93179 90021.">
+<meta name="theme-color" content="#6B4226">
+<meta property="og:title" content="Heritage Haveli — Punjabi Heritage Hotel & Restaurant, Rupnagar">
+<meta property="og:description" content="A 3-star heritage hotel & restaurant on National Highway 21, Roopnagar, Punjab — authentic Punjabi hospitality, 17 air-conditioned rooms and the Maharaja suite. Call +91 93179 90021.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Hotel",
+  "name": "Heritage Haveli",
+  "description": "A 3-star heritage hotel and restaurant on National Highway 21, Roopnagar, Punjab — authentic Punjabi hospitality with traditional cuisine and modern comfort.",
+  "telephone": "+91 93179 90021",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "National Highway 21",
+    "addressLocality": "Roopnagar, Rupnagar",
+    "addressRegion": "Punjab",
+    "postalCode": "140108",
+    "addressCountry": "IN"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 30.8987713, "longitude": 76.5493011 },
+  "starRating": { "@type": "StarRating", "ratingValue": "3" },
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "Free Wi-Fi" },
+    { "@type": "LocationFeatureSpecification", "name": "Free parking" },
+    { "@type": "LocationFeatureSpecification", "name": "Air-conditioned rooms" },
+    { "@type": "LocationFeatureSpecification", "name": "Restaurant" },
+    { "@type": "LocationFeatureSpecification", "name": "Room service" },
+    { "@type": "LocationFeatureSpecification", "name": "Laundry service" }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%236B4226' stroke-width='2'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' font-weight='700' text-anchor='middle' fill='%236B4226'%3EH%3C/text%3E%3C/svg%3E">
+
+<style>
+/* ============================================================
+   HERITAGE HAVELI — Design System
+   Brown / Gold / White · Editorial heritage · No template patterns
+   Layer 1 primitives · Layer 2 semantic · Layer 3 components
+   ============================================================ */
+
+/* ---------- Layer 1: Primitive tokens ---------- */
+:root {
+  /* Spacing foundation */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* Color primitives */
+  --brown-deep: #3E2A1F;   /* deep heritage brown */
+  --brown:      #6B4226;   /* primary brand brown */
+  --brown-warm: #9A6B48;   /* warm secondary brown */
+  --gold:       #C9A227;   /* heritage gold accent */
+  --gold-light: #E7D8A0;   /* soft gold tint */
+  --white:      #FFFFFF;
+  --cream:      #FAF5ED;   /* warm off-white */
+  --cream-deep: #EDE2CD;   /* deeper cream */
+  --ink:        #292119;   /* warm near-black text */
+  --muted:      #6E6254;   /* muted warm text */
+  --border:     #D9CAB3;   /* soft border */
+  --surface:    #FFFFFF;
+
+  /* Typography */
+  --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans:  'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Radius & motion */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+  --transition: 250ms ease;
+
+  /* Containers */
+  --container-max: 1100px;
+  --container-wide: 1320px;
+
+  /* Section rhythm */
+  --section-desktop: 100px;
+  --section-tablet: 80px;
+  --section-mobile: 60px;
+}
+
+/* ---------- Layer 2: Semantic tokens ---------- */
+:root {
+  --bg: var(--white);
+  --bg-soft: var(--cream);
+  --bg-band: var(--cream-deep);
+  --surface: var(--white);
+  --text-primary: var(--ink);
+  --text-secondary: var(--brown-deep);
+  --text-muted: var(--muted);
+  --accent: var(--gold);
+  --border-color: var(--border);
+  --shadow-sm: 0 2px 8px rgba(31, 22, 15, 0.06);
+  --shadow-lg: 0 20px 60px rgba(31, 22, 15, 0.08);
+}
+
+/* ---------- Reset & base ---------- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 72px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: clamp(15px, 1.05vw, 17px);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 { font-family: var(--font-serif); font-weight: 700; line-height: 1.15; }
+
+a { color: inherit; text-decoration: none; }
+
+img { max-width: 100%; display: block; } /* no photos used; retained for safety */
+
+/* ---------- Focus states ---------- */
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ---------- Masthead — vertical editorial navigation ---------- */
+.masthead {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  border-bottom: 1px solid var(--border-color);
+  background: rgba(250, 245, 237, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  height: 72px;
+}
+
+.masthead-inner {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  gap: var(--space-6);
+  box-sizing: content-box;
+}
+
+.brand {
+  font-family: var(--font-serif);
+  font-weight: 900;
+  font-size: clamp(20px, 1.8vw, 28px);
+  letter-spacing: -0.02em;
+  color: var(--brown-deep);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  cursor: pointer;
+}
+
+.brand mark {
+  background: var(--gold);
+  color: var(--white);
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 0.62em;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.nav-list {
+  display: none;
+  list-style: none;
+  gap: var(--space-6);
+}
+
+.nav-list a {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(15px, 1.1vw, 18px);
+  color: var(--ink);
+  padding: var(--space-2) 0;
+  position: relative;
+}
+
+.nav-list a::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0;
+  width: 0; height: 2px;
+  background: var(--gold);
+  transition: width var(--transition);
+}
+
+.nav-list a:hover::after,
+.nav-list a:focus-visible::after { width: 100%; }
+
+.nav-list a:hover,
+.nav-list a:focus-visible { color: var(--brown); }
+
+.mobile-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px; height: 40px;
+  border: 1px solid var(--border-color);
+  background: var(--white);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.mobile-toggle svg { width: 20px; height: 20px; fill: var(--ink); }
+
+.mobile-actions {
+  display: none;
+  gap: var(--space-3);
+}
+
+.btn-call-mobile {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-5);
+  background: var(--brown-deep);
+  color: var(--white);
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 13px;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+}
+
+.btn-call-mobile:hover { background: var(--brown); }
+
+/* ---------- Hero — typography-dominant, asymmetric ---------- */
+.hero {
+  position: relative;
+  padding: var(--space-20) var(--space-6) var(--space-24);
+  background: linear-gradient(180deg, var(--white) 0%, var(--cream) 100%);
+  overflow: hidden;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: var(--container-wide);
+  margin: 0 auto;
+  width: 100%;
+}
+
+.hero-band {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-20);
+  align-items: center;
+  grid-template-areas: "text visual";
+}
+
+.hero-deck {
+  grid-area: text;
+  padding-right: var(--space-12);
+}
+
+.hero-visual {
+  grid-area: visual;
+  position: relative;
+  height: 380px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.hero-kicker {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: clamp(13px, 1vw, 15px);
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: var(--space-5);
+  display: block;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 8vw, 110px);
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  color: var(--brown-deep);
+  margin-bottom: var(--space-8);
+}
+
+.hero h1 em {
+  font-style: italic;
+  color: var(--brown);
+}
+
+.hero-statement {
+  font-size: clamp(16px, 1.3vw, 20px);
+  color: var(--text-secondary);
+  max-width: 38ch;
+  margin-bottom: var(--space-10);
+  line-height: 1.5;
+}
+
+.hero-cta-group {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-5) var(--space-10);
+  background: var(--brown-deep);
+  color: var(--white);
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: clamp(15px, 1.2vw, 19px);
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+  transition: background var(--transition), transform var(--transition);
+}
+
+.btn-primary:hover { background: var(--brown); transform: translateY(-2px); }
+.btn-primary:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-5) var(--space-10);
+  background: transparent;
+  color: var(--brown-deep);
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: clamp(15px, 1.2vw, 19px);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.btn-secondary:hover {
+  border-color: var(--gold);
+  color: var(--brown);
+  background: var(--cream);
+}
+
+.btn-secondary svg { fill: var(--brown-deep); width: 16px; height: 16px; }
+
+.hero-motif {
+  width: 100%; height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-arch {
+  width: 260px; height: 260px;
+}
+
+.hero-arch path { fill: none; stroke: var(--border-color); stroke-width: 2; }
+.hero-arch path.accent { stroke: var(--gold); stroke-width: 2.5; }
+.hero-arch path.base { opacity: 0.35; }
+
+/* ---------- Section wrapper ---------- */
+.section {
+  padding: var(--section-desktop) var(--space-6);
+}
+
+.section-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  width: 100%;
+}
+
+.section-eyebrow {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: clamp(13px, 1vw, 15px);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: var(--space-4);
+  display: block;
+}
+
+.section-head {
+  font-size: clamp(28px, 4vw, 46px);
+  color: var(--brown-deep);
+  margin-bottom: var(--space-8);
+  letter-spacing: -0.02em;
+}
+
+.section-rule {
+  width: 48px; height: 3px;
+  background: var(--gold);
+  border: none;
+  margin: 0 0 var(--space-10);
+  border-radius: 2px;
+}
+
+.section-text {
+  color: var(--text-secondary);
+  font-size: clamp(15px, 1.1vw, 17px);
+  line-height: 1.75;
+  max-width: 62ch;
+  margin-bottom: var(--space-10);
+}
+
+/* ---------- Corridor — editorial narrative path ---------- */
+.corridor {
+  background: var(--bg-soft);
+  position: relative;
+}
+
+.corridor::before {
+  content: '';
+  position: absolute;
+  top: var(--space-16); bottom: var(--space-16);
+  left: 48px; width: 2px;
+  background: linear-gradient(to bottom, var(--gold), transparent 60%);
+  opacity: 0.5;
+}
+
+.corridor-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  width: 100%;
+}
+
+.corridor-intro {
+  max-width: 42ch;
+  margin-bottom: var(--space-16);
+}
+
+.corridor-path {
+  list-style: none;
+  margin: var(--space-12) 0;
+}
+
+.corridor-item {
+  position: relative;
+  padding-left: 100px;
+  margin-bottom: var(--space-14);
+  min-height: 150px;
+}
+
+.corridor-dot {
+  position: absolute;
+  left: 42px; top: 4px;
+  width: 12px; height: 12px;
+  background: var(--gold);
+  border-radius: 50%;
+  border: 3px solid var(--bg-soft);
+  box-shadow: 0 0 0 4px var(--bg-soft);
+}
+
+.corridor-item h3 {
+  font-family: var(--font-serif);
+  font-size: clamp(19px, 2vw, 24px);
+  color: var(--brown-deep);
+  margin-bottom: var(--space-3);
+}
+
+.corridor-item p {
+  color: var(--text-secondary);
+  font-size: clamp(14px, 1vw, 15px);
+  line-height: 1.7;
+  max-width: 46ch;
+}
+
+/* ---------- Rooms — narrative, not cards ---------- */
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-8);
+  margin-top: var(--space-8);
+}
+
+.room-narrative {
+  padding: var(--space-10) var(--space-8);
+  background: var(--surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  position: relative;
+  overflow: hidden;
+}
+
+.room-narrative::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 3px;
+  background: linear-gradient(90deg, var(--gold), var(--brown-warm));
+}
+
+.room-tag {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: block;
+  margin-bottom: var(--space-4);
+}
+
+.room-narrative h3 {
+  font-size: clamp(17px, 1.6vw, 20px);
+  color: var(--brown-deep);
+  margin-bottom: var(--space-4);
+}
+
+.room-narrative p {
+  font-size: clamp(13px, 1vw, 14px);
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: var(--space-6);
+}
+
+.room-narrative .room-detail {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  color: var(--brown);
+  font-size: clamp(13px, 1vw, 14px);
+}
+
+/* ---------- Split editorial section ---------- */
+.split-editorial {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-14);
+  align-items: center;
+  margin-top: var(--space-12);
+}
+
+.split-content { max-width: 44ch; }
+
+.split-content h3 {
+  font-family: var(--font-serif);
+  font-size: clamp(22px, 3vw, 30px);
+  color: var(--brown-deep);
+  margin-bottom: var(--space-6);
+}
+
+.split-content ul {
+  list-style: none;
+  margin-bottom: var(--space-8);
+}
+
+.split-content li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: var(--space-5);
+  color: var(--text-secondary);
+  font-size: clamp(14px, 1.1vw, 15px);
+  line-height: 1.7;
+}
+
+.split-content li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+  font-size: 1.2em;
+  font-weight: 700;
+}
+
+.split-visual {
+  position: relative;
+  height: 340px;
+  width: 100%;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--cream);
+}
+
+.split-motif {
+  width: 100%; height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.split-lattice path { fill: none; stroke: var(--border-color); stroke-width: 1.5; opacity: 0.5; }
+.split-lattice path.accent { stroke: var(--gold); opacity: 0.9; }
+
+/* ---------- Suite — gold premium ---------- */
+.suite {
+  background: var(--bg-soft);
+  position: relative;
+}
+
+.suite-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  width: 100%;
+}
+
+.suite-frame {
+  position: relative;
+  padding: var(--space-16) var(--space-12);
+  border: 2px solid var(--gold);
+  border-radius: var(--radius-lg);
+  background: var(--white);
+}
+
+.suite-frame::before {
+  content: '';
+  position: absolute;
+  top: -2px; left: -2px; right: -2px; bottom: -2px;
+  border: 2px solid var(--brown-deep);
+  border-radius: var(--radius-lg);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.suite-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: var(--space-8);
+}
+
+.suite-head h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(26px, 4vw, 40px);
+  color: var(--brown-deep);
+}
+
+.suite-badge {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(13px, 1vw, 15px);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  background: rgba(201, 162, 39, 0.1);
+  padding: var(--space-2) var(--space-6);
+  border-radius: var(--radius-full);
+  border: 1px solid var(--gold-light);
+}
+
+.suite-text {
+  color: var(--text-secondary);
+  font-size: clamp(14px, 1.1vw, 16px);
+  line-height: 1.75;
+  max-width: 56ch;
+  margin-bottom: var(--space-10);
+}
+
+/* ---------- Visit / location ---------- */
+.visit {
+  position: relative;
+  overflow: hidden;
+}
+
+.visit-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.visit-head {
+  text-align: center;
+  margin-bottom: var(--space-14);
+}
+
+.visit-head h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(28px, 4vw, 46px);
+  color: var(--brown-deep);
+  margin-bottom: var(--space-4);
+}
+
+.visit-head p {
+  color: var(--text-secondary);
+  font-size: clamp(14px, 1.1vw, 16px);
+}
+
+.visit-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-14);
+}
+
+.contact-card {
+  padding: var(--space-12);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.contact-item {
+  display: flex;
+  gap: var(--space-4);
+  margin-bottom: var(--space-7);
+  align-items: flex-start;
+}
+
+.contact-item svg { width: 20px; height: 20px; fill: var(--brown); flex-shrink: 0; margin-top: 3px; }
+
+.contact-item strong {
+  font-family: var(--font-serif);
+  color: var(--ink);
+  font-size: clamp(14px, 1vw, 15px);
+}
+
+.contact-item p, .contact-item a {
+  color: var(--text-secondary);
+  font-size: clamp(13px, 1vw, 14px);
+  line-height: 1.6;
+}
+
+.contact-item a:hover { color: var(--brown); text-decoration: underline; }
+
+.visit-map {
+  position: relative;
+  height: 420px;
+  width: 100%;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--cream);
+}
+
+.visit-map iframe {
+  width: 100%; height: 100%;
+  border: none;
+  display: block;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  border-top: 1px solid var(--border-color);
+  background: var(--brown-deep);
+  color: var(--cream-deep);
+  padding: var(--space-16) var(--space-6) var(--space-12);
+}
+
+.site-footer .footer-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-10);
+  align-items: start;
+  border-bottom: 1px solid rgba(237, 226, 205, 0.2);
+  padding-bottom: var(--space-10);
+  margin-bottom: var(--space-10);
+}
+
+.footer-brand {
+  font-family: var(--font-serif);
+  font-weight: 900;
+  font-size: clamp(20px, 1.8vw, 26px);
+  color: var(--white);
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-6);
+}
+
+.footer-brand mark { background: var(--gold); color: var(--brown-deep); }
+
+.footer-note {
+  color: var(--cream-deep);
+  font-size: clamp(13px, 1vw, 14px);
+  max-width: 40ch;
+  line-height: 1.7;
+  opacity: 0.85;
+  margin-top: var(--space-4);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-6);
+  font-size: clamp(12px, 0.9vw, 13px);
+  color: rgba(237, 226, 205, 0.5);
+}
+
+.social { display: flex; gap: var(--space-4); }
+
+.social a {
+  color: rgba(237, 226, 205, 0.6);
+  transition: color var(--transition);
+}
+
+.social a:hover { color: var(--gold-light); }
+
+/* ---------- Utilities ---------- */
+.text-center { text-align: center; }
+.nowrap { white-space: nowrap; }
+
+.hidden { display: none !important; }
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .nav-list { display: none; position: absolute; top: 72px; left: 0; right: 0; background: var(--bg-soft); border-bottom: 1px solid var(--border-color); padding: var(--space-8) var(--space-6); flex-direction: column; gap: var(--space-3); box-shadow: var(--shadow-lg); z-index: 900; }
+  .nav-list.open { display: flex; }
+  .nav-list a { padding: var(--space-3) 0; border-bottom: 1px solid var(--border-color); width: 100%; }
+  .nav-list a::after { display: none; }
+  .mobile-actions { display: flex; }
+  .masthead-inner { padding: 0 var(--space-4); gap: var(--space-4); }
+  .hero-band { grid-template-columns: 1fr; gap: var(--space-12); }
+  .hero-deck { padding-right: 0; padding-bottom: var(--space-12); grid-area: text; }
+  .hero-visual { height: 300px; grid-area: visual; }
+  .hero-motif { justify-content: flex-end; }
+  .hero h1 { font-size: clamp(34px, 10vw, 72px); }
+  .section { padding: var(--section-tablet) var(--space-5); }
+  .corridor::before { left: 48px; }
+  .corridor-item { padding-left: 100px; }
+  .corridor-dot { left: 42px; top: 4px; width: 10px; height: 10px; }
+  .split-editorial { grid-template-columns: 1fr; gap: var(--space-10); }
+  .split-visual { height: 280px; }
+  .suite-frame { padding: var(--space-12) var(--space-8); }
+  .visit-grid { grid-template-columns: 1fr; gap: var(--space-10); }
+  .visit-map { height: 300px; }
+  .footer-inner { gap: var(--space-8); padding-bottom: var(--space-10); margin-bottom: var(--space-10); }
+  .footer-note { max-width: none; text-align: left; }
+  .footer-bottom { flex-direction: column; gap: var(--space-4); align-items: flex-start; }
+}
+
+@media (max-width: 480px) {
+  .hero-visual { height: 240px; }
+  .hero-arch { width: 200px; height: 200px; }
+  .section-eyebrow { letter-spacing: 0.24em; }
+  .corridor-item { padding-left: 90px; min-height: 120px; }
+  .corridor-dot { left: 42px; width: 9px; height: 9px; }
+  .rooms-grid { grid-template-columns: 1fr; }
+  .contact-card { padding: var(--space-8); }
+  .footer-inner { gap: var(--space-6); padding-bottom: var(--space-8); margin-bottom: var(--space-8); }
+}
+</style>
+
+</head>
+<body>
+
+<!-- ================= MASTHEAD ================= -->
+<header class="masthead" aria-label="Main navigation">
+  <div class="masthead-inner">
+    <div class="brand" aria-label="Heritage Haveli">
+      <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <circle cx="32" cy="32" r="28" fill="none" stroke="#6B4226" stroke-width="2.5"/>
+        <path d="M18 32 Q32 20 46 32 T18 32" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"/>
+        <text x="32" y="43" font-family="Georgia,serif" font-size="22" font-weight="700" text-anchor="middle" fill="#6B4226">H</text>
+      </svg>
+      Heritage<span class="mark" style="background:#C9A227;color:#fff;padding:2px 8px;border-radius:4px;font-family:Inter,sans-serif;font-weight:700;font-size:0.62em;letter-spacing:0.14em;text-transform:uppercase;margin-left:6px;">Haveli</span>
+    </div>
+
+    <ul class="nav-list" id="navList">
+      <li><a href="#corridor">Heritage</a></li>
+      <li><a href="#rooms">Rooms</a></li>
+      <li><a href="#hospitality">Hospitality</a></li>
+      <li><a href="#restaurant">Restaurant</a></li>
+      <li><a href="#suite">Maharaja Suite</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+
+    <div class="mobile-actions">
+      <button class="btn-call-mobile" aria-label="Call Heritage Haveli">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.62 10.79c1.44-2.83 3.76-5.14 6.59-6.59l2.2-2.2A1 1 0 0 1 16 2h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1.51.79L18.3 6.9c-1.17-1.95-2.99-3.63-5.4-4.49L11.9 1.52A1 1 0 0 0 11 2H7a1 1 0 0 0-.79 1.51L5.44 7.3c-1.17 1.95-1.94 3.75-2.01 5.63a13.2 13.2 0 0 0 1.19 4.33c0 .14.03.28.06.42l-3.3 3.3A1 1 0 0 0 1 16v4a1 1 0 0 0 1 1h4a1 1 0 0 0 .79-1.51L6.9 18.3c-1.95-1.17-3.63-2.99-4.49-5.4l-.85-.85A1 1 0 0 1 1 11V7a1 1 0 0 1 1-1h4a1 1 0 0 1 .79 1.51l-.85.85C5.4 9.41 8.2 12 10.79 13.43c.14 0 .28.03.42.06 1.48.48 2.99.72 4.33 1.19 1.88-.07 3.68-.84 5.63-2l3.3-3.3a1 1 0 0 0 1.51-.79V22a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-4a1 1 0 0 0-.79-1.51L18.3 6.9c-1.95-1.17-3.63-2.99-4.49-5.4L12.96 0.65A1 1 0 0 0 11 1H7a1 1 0 0 0-.79 1.51L5.44 7.3c-1.17 1.95-1.94 3.75-2.01 5.63a13.2 13.2 0 0 0 1.19 4.33c0 .14.03.28.06.42z" fill="#3E2A1F"/></svg>
+        Call us
+      </button>
+      <button class="mobile-toggle" id="mobileToggle" aria-expanded="false" aria-controls="navList">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h18M3 6h18M3 18h18" stroke="#292119" stroke-width="2.5" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" aria-labelledby="heroLabel">
+  <div class="hero-inner">
+    <div class="hero-band">
+      <div class="hero-deck">
+        <span id="heroLabel" class="hero-kicker">A Punjabi heritage home on NH21 · Rupnagar, Punjab</span>
+        <h1>Heritage<span style="color:#6B4226;"> Haveli</span></h1>
+        <p class="hero-statement">An authentic Punjabi heritage hotel &amp; restaurant on National Highway 21 — where traditional hospitality meets the comforts of a modern stay.</p>
+        <div class="hero-cta-group">
+          <a href="https://maps.app.goo.gl/Fsi1QxbbFNKZbsVd9" target="_blank" rel="noopener" class="btn-primary">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2C8.13 2 5 5.13 5 9c0 2.49 1.18 4.65 2.81 6.05L5 22l5.95-2.19C17.35 19.82 19 17.66 19 15c0-3.87-3.13-7-7-7zM9 11.26l-3.21 3.21C5.41 15.29 4 17.02 4 19c0 1.1.89 2 2 2h1.98l-3.21 3.21A1 1 0 0 0 5 22h2c0-.73.3-1.41.79-1.96l3.21-3.21A9.93 9.93 0 0 0 13 9c0-2.19-.79-4.24-2.07-5.8l-3.21 3.21A1 1 0 0 0 9 11.26z" fill="#fff"/></svg>
+            Get directions
+          </a>
+          <a href="tel:+919317990021" class="btn-secondary">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.62 10.79c1.44-2.83 3.76-5.14 6.59-6.59l2.2-2.2A1 1 0 0 1 16 2h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1.51.79L18.3 6.9c-1.17-1.95-2.99-3.63-5.4-4.49L11.9 1.52A1 1 0 0 0 11 2H7a1 1 0 0 0-.79 1.51L5.44 7.3c-1.17 1.95-1.94 3.75-2.01 5.63a13.2 13.2 0 0 0 1.19 4.33c0 .14.03.28.06.42l-3.3 3.3A1 1 0 0 0 1 16v4a1 1 0 0 0 1 1h4a1 1 0 0 0 .79-1.51L6.9 18.3c-1.95-1.17-3.63-2.99-4.49-5.4l-.85-.85A1 1 0 0 1 1 11V7a1 1 0 0 1 1-1h4a1 1 0 0 1 .79 1.51l-.85.85C5.4 9.41 8.2 12 10.79 13.43c.14 0 .28.03.42.06 1.48.48 2.99.72 4.33 1.19 1.88-.07 3.68-.84 5.63-2l3.3-3.3a1 1 0 0 0 1.51-.79V22a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-4a1 1 0 0 0-.79-1.51L18.3 6.9c-1.95-1.17-3.63-2.99-4.49-5.4L12.96 0.65A1 1 0 0 0 11 1H7a1 1 0 0 0-.79 1.51L5.44 7.3c-1.17 1.95-1.94 3.75-2.01 5.63a13.2 13.2 0 0 0 1.19 4.33c0 .14.03.28.06.42z" fill="#6B4226"/></svg>
+            Call +91 93179 90021
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-motif">
+          <svg class="hero-arch" viewBox="0 0 300 300" aria-hidden="true" focusable="false">
+            <circle cx="150" cy="160" r="130" class="base"/>
+            <path d="M40 160 Q150 40 260 160" class="accent" stroke-linecap="round"/>
+            <path d="M150 30 Q150 160 150 290" class="base" stroke-linecap="round"/>
+            <path d="M90 160 Q150 90 210 160" class="base" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CORRIDOR ================= -->
+<section class="corridor" id="corridor" aria-labelledby="corridorLabel">
+  <div class="corridor-inner">
+    <span class="section-eyebrow">The corridor</span>
+    <h2 id="corridorLabel">A corridor of stories</h2>
+    <hr class="section-rule">
+    <p class="section-text">Heritage Haveli is more than a place to rest — it is a living corridor of Punjabi tradition. From the architecture of the building to the music that fills the restaurant, every element is drawn from the culture of Rupnagar and the road that brings travellers here.</p>
+    <ul class="corridor-path" role="list">
+      <li class="corridor-item">
+        <div class="corridor-dot"></div>
+        <h3>The building</h3>
+        <p>Haveli-style architecture set on National Highway 21, near 6th Mile Stone, Roopnagar — a property shaped by its surroundings and built to welcome.</p>
+      </li>
+      <li class="corridor-item">
+        <div class="corridor-dot"></div>
+        <h3>17 rooms</h3>
+        <p>Seventeen air-conditioned bedrooms, each furnished to offer quiet comfort after a day on the road. Bespoke details, wooden floors, and modern facilities throughout.</p>
+      </li>
+      <li class="corridor-item">
+        <div class="corridor-dot"></div>
+        <h3>The Maharaja suite</h3>
+        <p>Our premier accommodation — a spacious suite designed for guests who want space, privacy, and a sense of distinction during their stay.</p>
+      </li>
+      <li class="corridor-item">
+        <div class="corridor-dot"></div>
+        <h3>Punjabi hospitality</h3>
+        <p>Traditional music, staff dressed in Punjabi attire, and an atmosphere that honours the warmth the region is known for.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= ROOMS ================= -->
+<section class="section" id="rooms" aria-labelledby="roomsLabel">
+  <div class="section-inner">
+    <span class="section-eyebrow">Rest in heritage</span>
+    <h2 id="roomsLabel">Rooms with character</h2>
+    <hr class="section-rule">
+    <p class="section-text">Seventeen air-conditioned bedrooms, each furnished for comfort after a long journey, plus our premier Maharaja suite for guests seeking more space and privacy.</p>
+    <div class="rooms-grid">
+      <article class="room-narrative">
+        <span class="room-tag">Standard</span>
+        <h3>Deluxe room</h3>
+        <p>A comfortable, air-conditioned room with bespoke furnishings and wooden flooring — simple, quiet, and ready for travellers on NH21.</p>
+        <span class="room-detail">Free Wi-Fi · Air conditioning · En-suite bathroom</span>
+      </article>
+      <article class="room-narrative">
+        <span class="room-tag">Family</span>
+        <h3>Family room</h3>
+        <p>More space for those travelling together, with the same attention to detail and a welcoming atmosphere for groups and families.</p>
+        <span class="room-detail">Extra bedding · Air conditioning · Parking</span>
+      </article>
+      <article class="room-narrative">
+        <span class="room-tag">Premier</span>
+        <h3>Maharaja suite</h3>
+        <p>Our finest accommodation — spacious, distinguished, and designed for guests who want a room that matches the heritage of the property.</p>
+        <span class="room-detail">Separate sitting area · Premium furnishings · Laundry service</span>
+      </article>
+    </div>
+    <p class="section-text" style="margin-top:var(--space-10);max-width:54ch;">Check-in is after 2 PM and check-out before 12 PM. Please confirm timings with the front desk when you book.</p>
+  </div>
+</section>
+
+<!-- ================= HOSPITALITY ================= -->
+<section class="section" id="hospitality" aria-labelledby="hospLabel">
+  <div class="section-inner">
+    <span class="section-eyebrow">Culture</span>
+    <h2 id="hospLabel">Punjabi hospitality</h2>
+    <hr class="section-rule">
+    <div class="split-editorial">
+      <div class="split-content">
+        <h3>Tradition you can feel</h3>
+        <ul role="list">
+          <li>Traditional Punjabi music plays through the restaurant during service.</li>
+          <li>Staff dressed in Punjabi attire welcome guests with regional warmth.</li>
+          <li>Authentic Punjabi cuisine served in a clean, air-conditioned dining room.</li>
+          <li>Free parking and free Wi-Fi for every guest.</li>
+        </ul>
+        <p style="font-size:clamp(13px,1vw,14px);color:var(--text-muted);">Heritage Haveli is a 3-star property rated 4.2/5 by over 23,000 guests on Google.</p>
+      </div>
+      <div class="split-visual">
+        <svg class="split-motif split-lattice" viewBox="0 0 300 340" aria-hidden="true" focusable="false">
+          <path d="M30 30 L270 30 M30 170 L270 170 M30 310 L270 310" class="base"/>
+          <path d="M30 100 L270 100 M30 240 L270 240" class="accent" stroke-linecap="round"/>
+          <path d="M80 30 L80 310 M220 30 L220 310" class="base"/>
+          <path d="M150 30 L150 310" class="accent" stroke-linecap="round"/>
+          <path d="M60 30 Q150 140 240 30 M60 310 Q150 200 240 310" fill="none" stroke="#E7D8A0" stroke-width="1.5" opacity="0.4"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESTAURANT ================= -->
+<section class="section" id="restaurant" aria-labelledby="restLabel" style="background:var(--bg-soft);">
+  <div class="section-inner">
+    <span class="section-eyebrow">Cuisine</span>
+    <h2 id="restLabel">Restaurant heritage</h2>
+    <hr class="section-rule">
+    <p class="section-text">The restaurant at Heritage Haveli serves authentic Punjabi food in an air-conditioned dining room where traditional music sets the tone. Room service and laundry service are available for guests who prefer to dine in.</p>
+    <div class="rooms-grid" style="margin-top:var(--space-8);">
+      <article class="room-narrative">
+        <span class="room-tag">Dining</span>
+        <h3>Punjabi thali</h3>
+        <p>A traditional spread of regional dishes — dal, sabzi, roti, rice, and accompaniments — served as a complete meal.</p>
+        <span class="room-detail">Air-conditioned dining · Room service available</span>
+      </article>
+      <article class="room-narrative">
+        <span class="room-tag">Breakfast</span>
+        <h3>Morning meal</h3>
+        <p>Free breakfast for guests, served to start the day before heading back out onto National Highway 21.</p>
+        <span class="room-detail">Complimentary for in-house guests · Served daily</span>
+      </article>
+      <article class="room-narrative">
+        <span class="room-tag">Evening</span>
+        <h3>Dinner service</h3>
+        <p>Warm Punjabi dishes served through the evening, with traditional music playing in the background.</p>
+        <span class="room-detail">Room service · Laundry service on request</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SUITE ================= -->
+<section class="suite" id="suite" aria-labelledby="suiteLabel">
+  <div class="suite-inner">
+    <div class="suite-frame">
+      <div class="suite-head">
+        <h2 id="suiteLabel">The Maharaja suite</h2>
+        <span class="suite-badge">Premier accommodation</span>
+      </div>
+      <p class="suite-text">Our most distinguished room — spacious, private, and appointed with premium furnishings. Designed for guests who want their stay to reflect the heritage of the property itself. Separate sitting area, enhanced comfort, and attentive service including laundry and room service.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VISIT ================= -->
+<section class="section" id="visit" aria-labelledby="visitLabel">
+  <div class="visit-inner">
+    <div class="visit-head text-center">
+      <h2 id="visitLabel">Plan your visit</h2>
+      <p>Heritage Haveli, National Highway 21, Roopnagar, Rupnagar, Punjab 140108 · Phone: <a href="tel:+919317990021">+91 93179 90021</a></p>
+    </div>
+    <div class="visit-grid">
+      <div class="contact-card">
+        <div class="contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#6B4226"/></svg>
+          <strong>Location</strong>
+          <p>National Highway 21, Roopnagar, Rupnagar, Punjab 140108, India</p>
+        </div>
+        <div class="contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.62 10.79c1.44-2.83 3.76-5.14 6.59-6.59l2.2-2.2A1 1 0 0 1 16 2h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1.51.79L18.3 6.9c-1.17-1.95-2.99-3.63-5.4-4.49L11.9 1.52A1 1 0 0 0 11 2H7a1 1 0 0 0-.79 1.51L5.44 7.3c-1.17 1.95-1.94 3.75-2.01 5.63a13.2 13.2 0 0 0 1.19 4.33c0 .14.03.28.06.42l-3.3 3.3A1 1 0 0 0 1 16v4a1 1 0 0 0 1 1h4a1 1 0 0 0 .79-1.51L6.9 18.3c-1.95-1.17-3.63-2.99-4.49-5.4l-.85-.85A1 1 0 0 1 1 11V7a1 1 0 0 1 1-1h4a1 1 0 0 1 .79 1.51l-.85.85C5.4 9.41 8.2 12 10.79 13.43c.14 0 .28.03.42.06 1.48.48 2.99.72 4.33 1.19 1.88-.07 3.68-.84 5.63-2l3.3-3.3a1 1 0 0 0 1.51-.79V22a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-4a1 1 0 0 0-.79-1.51L18.3 6.9c-1.95-1.17-3.63-2.99-4.49-5.4L12.96 0.65A1 1 0 0 0 11 1H7a1 1 0 0 0-.79 1.51L5.44 7.3c-1.17 1.95-1.94 3.75-2.01 5.63a13.2 13.2 0 0 0 1.19 4.33c0 .14.03.28.06.42z" fill="#6B4226"/></svg>
+          <strong>Phone</strong>
+          <p><a href="tel:+919317990021">+91 93179 90021</a></p>
+        </div>
+        <div class="contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 16H6v-4h12v4z" fill="#6B4226"/></svg>
+          <strong>Check-in / Check-out</strong>
+          <p>After 2 PM · Before 12 PM</p>
+        </div>
+        <div class="contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 2c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zM7 15c-1.1 0-2-.9-2-2h4c0 1.1-.9 2-2 2z" fill="#6B4226"/></svg>
+          <strong>Amenities</strong>
+          <p>Free Wi-Fi · Free breakfast · Parking · Air-conditioned rooms · Restaurant · Room service · Laundry service</p>
+        </div>
+      </div>
+
+      <div class="visit-map">
+        <iframe src="https://www.google.com/maps/embed/v1/place?key=AIzaSyBoYjeRtfVI0Jd8Q_9mnflo9i4sOYpShB0&q=Heritage+Haveli+National+Highway+21+Roopnagar+Rupnagar+Punjab+140108" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" aria-label="Location of Heritage Haveli on Google Maps"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">Heritage<span style="background:#C9A227;color:#3E2A1F;padding:1px 6px;border-radius:3px;font-family:Inter,sans-serif;font-weight:700;font-size:0.6em;letter-spacing:0.14em;text-transform:uppercase;margin-left:4px;">Haveli</span></div>
+      <p class="footer-note" style="margin-top:var(--space-4);">A Punjabi heritage hotel &amp; restaurant on National Highway 21, Roopnagar, Punjab.</p>
+    </div>
+    <div class="footer-note text-center" style="text-align:right;">Follow us on <a href="https://www.facebook.com/Heritage.Haveli.Ropar" target="_blank" rel="noopener" style="color:var(--gold-light);">Facebook</a> for updates from the property.</div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Heritage Haveli · Rupnagar, Punjab</span>
+    <span>Designed as a business-specific digital experience · No template</span>
+  </div>
+</footer>
+
+<script>
+(function() {
+  var toggle = document.getElementById('mobileToggle');
+  var nav = document.getElementById('navList');
+  var expanded = false;
+
+  toggle.addEventListener('click', function() {
+    expanded = !expanded;
+    toggle.setAttribute('aria-expanded', String(expanded));
+    nav.classList.toggle('open', expanded);
+  });
+
+  // Close nav when a link is clicked
+  nav.querySelectorAll('a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      expanded = false;
+      toggle.setAttribute('aria-expanded', 'false');
+      nav.classList.remove('open');
+    });
+  });
+
+  // Smooth reveal for corridor items on scroll
+  var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+
+  document.querySelectorAll('.corridor-item, .room-narrative, .suite-frame').forEach(function(el) {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity 500ms ease, transform 500ms ease';
+    observer.observe(el);
+  });
+})();
+</script>
+
+</body>
+</html>
