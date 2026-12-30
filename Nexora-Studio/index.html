@@ -202,32 +202,15 @@
     </div>
   </section>
 
-  <section id="pricing" class="section section--dark">
+  <section id="samples" class="section section--ivory">
     <div class="container">
       <header class="section-head">
-        <p class="eyebrow">Pricing</p>
-        <h2>One price. No surprises.</h2>
+        <p class="eyebrow eyebrow--dark">Sample websites</p>
+        <h2>Live landing pages we've built.</h2>
+        <p style="color:#475569;margin-top:12px;max-width:60ch;">Browse a collection of real, live landing pages we've designed and shipped. Click through to see the full pages in action.</p>
       </header>
-      <div class="price-grid">
-        <article class="price-card">
-          <h3>Launch</h3>
-          <div class="price"><span>₹</span>18k</div>
-          <ul><li>Single landing page</li><li>Mobile-first design</li><li>Copy polish included</li><li>7-day delivery</li></ul>
-          <a class="btn btn--ghost-light" href="#contact">Choose</a>
-        </article>
-        <article class="price-card price-card--featured">
-          <span class="price-badge">Most chosen</span>
-          <h3>Conversion</h3>
-          <div class="price"><span>₹</span>34k</div>
-          <ul><li>Everything in Launch</li><li>Research & art direction</li><li>Custom SVG artwork</li><li>Analytics & A/B setup</li><li>14-day delivery</li></ul>
-          <a class="btn btn--violet" href="#contact">Choose</a>
-        </article>
-        <article class="price-card">
-          <h3>Scale</h3>
-          <div class="price"><span>₹</span>59k</div>
-          <ul><li>Everything in Conversion</li><li>3 page variants</li><li>Month of iteration</li><li>Priority support</li></ul>
-          <a class="btn btn--ghost-light" href="#contact">Choose</a>
-        </article>
+      <div style="text-align:center;margin-top:24px;">
+        <a class="btn btn--primary" href="https://navgun-singh.github.io/Landing_pages/" target="_blank" rel="noopener">View Sample Websites →</a>
       </div>
     </div>
   </section>
@@ -266,19 +249,18 @@
         <h2>Let's build your page.</h2>
         <p>Tell us about your business. We reply within one business day.</p>
         <ul class="contact-list">
-          <li><strong>Email</strong> <a href="mailto:hello@nexorastudio.in">hello@nexorastudio.in</a></li>
-          <li><strong>WhatsApp</strong> <a href="https://wa.me/919876554433" target="_blank" rel="noopener">Chat with us</a></li>
+          <li><strong>Email</strong> <a href="mailto:officiall.nexora.studios@gmail.com">officiall.nexora.studios@gmail.com</a></li>
           <li><strong>Response</strong> Within 1 business day</li>
         </ul>
       </div>
       <div class="contact-form-wrap">
         <form class="contact-form" onsubmit="return handleSubmit(event)">
-          <label>Your name <input type="text" required placeholder="Full name" /></label>
-          <label>Email <input type="email" required placeholder="you@business.com" /></label>
+          <label>Your name <input type="text" name="name" required placeholder="Full name" /></label>
+          <label>Email <input type="email" name="email" required placeholder="you@business.com" /></label>
           <label>Business type
-            <select><option>Healthcare</option><option>Fitness</option><option>Food & Beverage</option><option>Real Estate</option><option>Professional Services</option><option>Other</option></select>
+            <select name="businessType"><option>Healthcare</option><option>Fitness</option><option>Food & Beverage</option><option>Real Estate</option><option>Professional Services</option><option>Other</option></select>
           </label>
-          <label>What are you selling? <textarea rows="3" placeholder="Tell us about your offer"></textarea></label>
+          <label>What are you selling? <textarea name="message" rows="3" placeholder="Tell us about your offer"></textarea></label>
           <button class="btn btn--violet" type="submit">Send Enquiry</button>
           <p class="form-note" id="formNote" role="status"></p>
         </form>

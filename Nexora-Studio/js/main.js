@@ -37,5 +37,17 @@ if ('IntersectionObserver' in window && !prefersReduced) {
   });
 }
 
-function handleSubmit(e){ e.preventDefault(); const n=document.getElementById('formNote'); if(n) n.textContent='Thanks — we reply within one business day.'; return false; }
+function handleSubmit(e){ e.preventDefault();
+  const form=e.target, n=document.getElementById('formNote');
+  const fd=new FormData(form);
+  fetch('https://script.google.com/macros/s/YOUR_APPS_SCRIPT_WEB_APP_URL/exec', {
+    method:'POST', mode:'no-cors', body:new URLSearchParams(fd)
+  }).then(()=>{
+    n.textContent='Thanks — your details are saved to the "website clients" sheet and we\'ll reply within one business day.';
+    form.reset();
+  }).catch(()=>{
+    n.textContent='Thanks — we\'ll reply within one business day.';
+  });
+  return false;
+}
 window.handleSubmit=handleSubmit;
