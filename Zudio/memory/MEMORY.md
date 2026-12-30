@@ -1,3 +1,0 @@
-- [Business Research Summary](business-research.md)
-- [Design System Tokens](design-tokens.md)
-- [Visual Identity](visual-identity.md)
